@@ -1,1 +1,1 @@
-# healthcare_data_analyst_week2
+# healthcare_data_analyst_internship
